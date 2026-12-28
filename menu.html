@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منوی رومنس | Romance Cafe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d8b46a;--gold2:#f3d99b;--bg:#090909;--panel:#151411;--muted:#aaa49a;--line:#393126}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#3b2b16 0,#15120d 34%,#080808 75%);color:#f7f1e7;font-family:Vazirmatn,sans-serif}
+header{padding:42px 18px 26px;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid #69532e}
+header:before,header:after{content:"✦";position:absolute;color:#9c7940;font-size:70px;opacity:.22;top:30px}header:before{right:8%}header:after{left:8%}
+.logo{width:72px;height:72px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:auto;color:var(--gold2);font:italic 42px Georgia;box-shadow:0 0 35px #b58b3b33}
+h1{font-size:clamp(30px,6vw,48px);margin:12px 0 2px;color:var(--gold2);letter-spacing:1px}header p{margin:4px;color:#c9bda7;font-size:13px;letter-spacing:2px}
+.ribbon{display:inline-block;margin-top:16px;padding:6px 18px;border:1px solid #856a3c;border-radius:30px;color:var(--gold2);font-size:12px}
+nav{position:sticky;top:0;z-index:5;background:#0d0c0bea;backdrop-filter:blur(12px);border-bottom:1px solid #554329;display:flex;gap:8px;overflow:auto;padding:12px max(14px,calc((100% - 1100px)/2));scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;color:#d9c9a9;border:1px solid #4a3b25;border-radius:30px;padding:7px 14px;font-size:12px}nav a:hover{background:#b18a48;color:#100d08}
+main{max-width:1100px;margin:28px auto;padding:0 16px}
+.intro{text-align:center;color:#b9ae9a;font-size:13px;margin:0 auto 30px;max-width:620px}
+section{margin:30px 0 42px;scroll-margin-top:82px}
+.section-title{display:flex;align-items:center;gap:14px;margin-bottom:16px}.section-title:before,.section-title:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#9d793e);flex:1}.section-title:after{background:linear-gradient(90deg,#9d793e,transparent)}
+h2{font-size:21px;color:var(--gold2);margin:0;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:11px}
+.item{background:linear-gradient(145deg,#1d1a14,#11100e);border:1px solid #3b3020;border-radius:15px;padding:13px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;transition:.2s}
+.item:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 25px #0008}
+.name{font-weight:600;font-size:14px}.sub{display:block;color:#8f8779;font-size:10px;margin-top:3px}
+.price{color:var(--gold2);font-weight:800;white-space:nowrap;font-size:14px}
+.price small{font-size:10px;color:#a89a7f;font-weight:400}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.size{font-size:11px;color:#d6c6a4;background:#292217;border:1px solid #59472a;padding:5px 8px;border-radius:8px;white-space:nowrap}
+.feature{background:linear-gradient(110deg,#3b2b16,#17130d 55%,#21180d);border:1px solid #8a6935;border-radius:18px;padding:22px;text-align:center;margin:24px 0}
+.feature strong{display:block;color:var(--gold2);font-size:18px}.feature span{color:#c9bda7;font-size:12px}
+footer{text-align:center;border-top:1px solid #4a3921;padding:26px 15px 35px;color:#a79a83;font-size:12px}footer b{color:var(--gold2)}
+.whatsapp{display:inline-block;margin-top:12px;background:linear-gradient(90deg,#b38a45,#e0c17c);color:#171108;text-decoration:none;padding:10px 22px;border-radius:30px;font-weight:800}
+@media(max-width:520px){header{padding-top:30px}.grid{grid-template-columns:1fr}.item{min-height:58px}main{padding:0 12px}}
+</style></head>
+<body>
+<header><div class="logo">R</div><h1>ROMANCE</h1><p>CAFE • RESTAURANT</p><div class="ribbon">طعمِ لحظه‌های خاص</div></header>
+<nav id="nav"></nav>
+<main><p class="intro">به رومنس خوش اومدی؛ اینجا برای هر سلیقه‌ای یک انتخاب خوشمزه داریم. منو رو ورق بزن و انتخابت رو پیدا کن.</p><div id="menu"></div>
+<div class="feature"><strong>یک تجربه متفاوت در رومنس</strong><span>برای رزرو میز و هماهنگی، با ما در ارتباط باش.</span></div></main>
+<footer><b>ROMANCE CAFE</b><br>اسلام‌آباد غرب • بلوار معلم<br><a class="whatsapp" href="https://wa.me/989211884645">رزرو و سفارش در واتساپ</a></footer>
+<script>
+const data = [
+["بار سرد",["نوشیدنی آلمانی|320","لیموناد کلاسیک|240","موهیتو|260","رد موهیتو|295","موکتل بری فرش|280","موکتل پیناکولا|280","اسموتی توت فرنگی|378","لیموناد خیار نعنا|245","آیس کارامل ماکیاتو|340","امریکانو|180","آیس امریکانو|190","معجون ویژه|397","شیر موز|343","شیر توت فرنگی|320"]],
+["بار گرم",["چای ماچا|250","چای ترش|250","چای سبز|250","چای ماسالا|275","چای ویژه|250","اسپرسو|140","کاپوچینو|275","لته|275","چای بابونه|250","چای نعناع|250","شیر زرد چوبه|250","شکلات داغ|275","چای زنجبیل عسل|250","گل گاو زبان|250","چای دارچین|250","شیر بادام داغ با وانیل|250"]],
+["پاستا",["چیکن الفردو|559","بیف الفردو|637","چیکن پارمسان|697"]],
+["سوخاری",["فیله استریپس|498","کوردن بلو|578","قارچ سوخاری|498","بشقاب سوخاری|699"]],
+["پیش غذا",["فرنچ فرایز|320","دیپ فرنچ فرایز|343","ماشروم فرنچ فرایز|364","پارمسان فرنچ فرایز|334","سیب مخصوص|374","سیب رومنس|550"]],
+["کیک",["کیک خیس شکلاتی|210","کیک بستنی|300"]],
+["سالاد",["سالاد گریل یک نفره|495","سالاد گریل دو نفره|623","سالاد سزار سوخاری یک نفره|495","سالاد سزار سوخاری دو نفره|623","مرغ گریل|573","سالاد چیکن کرپسپی|573"]],
+["پنینی",["فاهیتا مرغ|577","فاهیتا گوشت|640","استیک مرغ|680","میکس|600","چیکن باربیکیو|570"]],
+["پیتزا آمریکایی",["گرایند دو نفره|699","گرایند سه نفره|799","رست بیف دو نفره|751","رست بیف سه نفره|832","رست پپرونی دو نفره|699","رست پپرونی سه نفره|779","رستیک دو نفره|838","رستیک سه نفره|889","چیکن باربیکیو دو نفره|613","چیکن باربیکیو سه نفره|683","چیکنزو دو نفره|594","چیکنزو سه نفره|667","قارچ و مرغ دو نفره|597","قارچ و مرغ سه نفره|667","وایت چیکن دو نفره|593","وایت چیکن سه نفره|683","کوردن بلو دو نفره|593","کوردن بلو سه نفره|689","چوریتسو دو نفره|592","چوریتسو سه نفره|863","پیتزا یونانی|783"]],
+["پیتزا ایتالیایی",["سیر استیک دو نفره|777","سیر استیک سه نفره|930","کوردن بلو دو نفره|612","کوردن بلو سه نفره|668","مارگاریتا دو نفره|568","مارگاریتا سه نفره|598","میت بال دو نفره|798","میت بال سه نفره|884","پپرونی دو نفره|648","پپرونی سه نفره|698","چیکن ماشروم دو نفره|625","چیکن ماشروم سه نفره|675"]],
+["غذای ایرانی",["چلو جوجه|650","چلو کوبیده|750","میکس|920","نگینی|790"]],
+["برگر",["مگا بیف برگر|677","زینگر برگر|447","دابل زینگر|520","دابل دن|888","کلاسیک|547","چیز برگر|577","ماشروم برگر|582","بیکن برگز|712"]],
+["قلیان",["ادامس نعنا|260","ادامس بادکنکی|260","ادامس دارچین|260","الو یخ|260","Love|260","تمشک بستنی|260","هندوانه نعنا|260","پرتغال خامه|260","دوسیب یخ|260","نوشابه|260","گاد فادر|260","پاستیل|260","شب های مسکو|260","شب های رومنس|315","رومنس vip|315","شیر نارگیل|260","هلو انبه|260","دوسیب شلیل|230","دوسیب|230","دوسیب چولک|230","لیمنعنا|260","شیخ مانی|260"]]
+];
+const nav=document.getElementById('nav'), menu=document.getElementById('menu');
+data.forEach((section,i)=>{
+ const id='cat'+i;
+ const a=document.createElement('a');a.href='#'+id;a.textContent=section[0];nav.appendChild(a);
+ const s=document.createElement('section');s.id=id;
+ const h=document.createElement('div');h.className='section-title';h.innerHTML='<h2>'+section[0]+'</h2>';s.appendChild(h);
+ const g=document.createElement('div');g.className='grid';
+ section[1].forEach(raw=>{
+  const [name,price]=raw.split('|');const item=document.createElement('div');item.className='item';
+  const n=document.createElement('div');n.className='name';n.textContent=name;
+  const p=document.createElement('div');p.className='price';p.textContent=price;
+  item.append(n,p);g.appendChild(item);
+ });
+ s.appendChild(g);menu.appendChild(s);
+});
+</script></body></html>
