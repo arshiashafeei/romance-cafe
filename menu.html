@@ -1,81 +1,36 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<title>منوی کافه‌رستوران رومنس</title>
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909"><title>منوی کافه‌رستوران رومنس</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
-:root{--gold:#d8b45a;--gold2:#f3df9b;--bg:#090909;--panel:#121212;--muted:#b9ae91}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% -10%,#30230b 0,transparent 42%),var(--bg);color:#f8f2e5;font-family:Vazirmatn,Tahoma,sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#d8b45a 1px,transparent 1px);background-size:39px 39px;mask-image:linear-gradient(to bottom,#000,transparent 75%)}
-.wrap{max-width:980px;margin:auto;padding:22px 16px 55px;position:relative}
-header{text-align:center;padding:24px 12px 14px}
-.logo{width:82px;height:82px;margin:0 auto 13px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font:700 40px Georgia,serif;box-shadow:0 0 0 5px #d8b45a18,0 0 28px #d8b45a30}
-.kicker{color:var(--gold);letter-spacing:4px;font-size:11px}
-h1{font-size:clamp(28px,6vw,43px);margin:7px 0 2px;color:var(--gold2);font-weight:800;text-shadow:0 2px 20px #d8b45a33}
-.subtitle{color:#c9bea4;font-size:13px}
-.ornament{color:var(--gold);letter-spacing:8px;margin:12px 0}
-.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px auto 10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;padding:12px 20px;border-radius:30px;font-weight:700;font-size:14px;transition:.2s}
-.btn-insta{background:linear-gradient(120deg,#f3df9b,#c69a39);color:#17120a;box-shadow:0 5px 22px #d8b45a30}
-.btn-wa{border:1px solid var(--gold);color:var(--gold2);background:#111}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.notice{font-size:11px;color:#8f846b;margin:10px auto 22px}
-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0 28px}
-nav a{font-size:12px;color:var(--gold2);border:1px solid #80652c88;padding:7px 12px;border-radius:22px;text-decoration:none;background:#17130c}
-section{margin:0 0 25px;scroll-margin-top:16px}
-h2{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:21px;margin:0 0 13px}
-h2:before,h2:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#9f7b32);flex:1}
-h2:after{background:linear-gradient(90deg,#9f7b32,transparent)}
-.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.item{background:linear-gradient(135deg,#171717,#0f0f0f);border:1px solid #8c6b2b66;border-radius:12px;padding:11px 13px;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;overflow:hidden}
-.item:before{content:"";position:absolute;right:0;top:15%;bottom:15%;width:2px;background:var(--gold)}
-.name{font-size:13px;font-weight:500}.price{white-space:nowrap;color:var(--gold2);font-weight:800;font-size:13px}
-.desc{color:#a99b7c;font-size:11px;margin-top:3px}
-footer{text-align:center;border-top:1px solid #8c6b2b66;padding:22px 8px 0;color:#a99b7c;font-size:12px}
-footer strong{color:var(--gold2)}
-@media(max-width:560px){.items{grid-template-columns:1fr}.wrap{padding-inline:13px}nav a{font-size:11px;padding:6px 9px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header>
-  <div class="logo">R</div>
-  <div class="kicker">ROMANCE CAFE & RESTAURANT</div>
-  <h1>کافه‌رستوران رومنس</h1>
-  <div class="subtitle">طعم لحظه‌های خاص، در فضایی به‌یادماندنی</div>
-  <div class="ornament">✦ ━━━━━ ❖ ━━━━━ ✦</div>
-  <div class="actions">
-    <a class="btn btn-insta" href="https://www.instagram.com/caferomance/" target="_blank" rel="noopener">◎ رزرو از طریق اینستاگرام</a>
-    <a class="btn btn-wa" href="https://wa.me/989211884645" target="_blank" rel="noopener">✆ رزرو از طریق واتساپ</a>
-  </div>
-  <div class="notice">برای رزرو، روی یکی از دکمه‌های بالا بزنید</div>
-</header>
-<nav>
-<a href="#cold">بار سرد</a><a href="#hot">بار گرم</a><a href="#pasta">پاستا</a><a href="#fried">سوخاری</a><a href="#starter">پیش‌غذا</a><a href="#cake">کیک</a><a href="#salad">سالاد</a><a href="#panini">پنینی</a><a href="#american">پیتزا آمریکایی</a><a href="#italian">پیتزا ایتالیایی</a><a href="#iranian">غذای ایرانی</a><a href="#burger">برگر</a><a href="#hookah">قلیان</a>
-</nav>
-<div id="menu"></div>
-<footer><div class="ornament">✦ ❖ ✦</div><strong>ROMANCE CAFE</strong><br>اسلام‌آباد غرب، بلوار معلم<br>با عشق، برای لحظه‌های شما</footer>
-</div>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap');
+:root{--g:#d8b45a;--gl:#f3df9b}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#30230b,transparent 42%),#090909;color:#f8f2e5;font-family:Vazirmatn,Tahoma,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:18px 14px 50px}header{text-align:center;padding:20px 10px 16px}
+.logo{width:76px;height:76px;margin:0 auto 12px;border:2px solid var(--g);border-radius:50%;display:grid;place-items:center;color:var(--gl);font:700 38px Georgia;box-shadow:0 0 0 5px #d8b45a18,0 0 25px #d8b45a30}
+.kicker{color:var(--g);letter-spacing:3px;font-size:11px}h1{font-size:clamp(27px,6vw,42px);margin:7px 0 2px;color:var(--gl)}.subtitle{color:#c9bea4;font-size:13px}.ornament{color:var(--g);letter-spacing:7px;margin:10px 0}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:15px auto 6px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:11px 18px;border-radius:28px;font-weight:700;font-size:13px}
+.insta{background:linear-gradient(120deg,#f3df9b,#c69a39);color:#17120a}.wa{border:1px solid var(--g);color:var(--gl);background:#111}.hint{font-size:11px;color:#95886d;margin:8px auto}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(9,9,9,.97);backdrop-filter:blur(12px);border-block:1px solid #9d7938;margin:0 -14px 24px;padding:10px 12px;box-shadow:0 8px 22px #0009}
+.nav-track{display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.nav-track::-webkit-scrollbar{display:none}
+.nav-card{flex:0 0 auto;min-width:88px;text-align:center;text-decoration:none;color:var(--gl);background:linear-gradient(145deg,#211b10,#111);border:1px solid #9d7938;border-radius:13px;padding:9px 12px;font-size:12px;font-weight:700;white-space:nowrap}
+section{margin:0 0 25px;scroll-margin-top:95px}h2{display:flex;align-items:center;gap:12px;color:var(--gl);font-size:21px;margin:0 0 13px}h2:before,h2:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#9f7b32);flex:1}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.item{background:linear-gradient(135deg,#191919,#101010);border:1px solid #8c6b2b70;border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;position:relative}.item:before{content:"";position:absolute;right:0;top:15%;bottom:15%;width:2px;background:var(--g)}.price{color:var(--gl);font-weight:800;white-space:nowrap}
+footer{text-align:center;border-top:1px solid #8c6b2b;padding:22px;color:#a99b7c;font-size:12px}@media(max-width:560px){.items{grid-template-columns:1fr}.sticky-nav{margin-inline:-13px}}
+</style></head><body><div class="wrap"><header><div class="logo">R</div><div class="kicker">ROMANCE CAFE &amp; RESTAURANT</div><h1>کافه‌رستوران رومنس</h1><div class="subtitle">طعم لحظه‌های خاص، در فضایی به‌یادماندنی</div><div class="ornament">✦ ━━━━━ ❖ ━━━━━ ✦</div><div class="actions"><a class="btn insta" href="https://www.instagram.com/caferomance/" target="_blank" rel="noopener">◎ رزرو از طریق اینستاگرام</a><a class="btn wa" href="https://wa.me/989211884645" target="_blank" rel="noopener">✆ رزرو از طریق واتساپ</a></div><div class="hint">برای رزرو روی دکمه موردنظر بزنید</div></header>
+<nav class="sticky-nav"><div class="nav-track"><a class="nav-card" href="#cold">بار سرد</a><a class="nav-card" href="#hot">بار گرم</a><a class="nav-card" href="#pasta">پاستا</a><a class="nav-card" href="#fried">سوخاری</a><a class="nav-card" href="#starter">پیش‌غذا</a><a class="nav-card" href="#cake">کیک</a><a class="nav-card" href="#salad">سالاد</a><a class="nav-card" href="#panini">پنینی</a><a class="nav-card" href="#american">پیتزا آمریکایی</a><a class="nav-card" href="#italian">پیتزا ایتالیایی</a><a class="nav-card" href="#iranian">غذای ایرانی</a><a class="nav-card" href="#burger">برگر</a><a class="nav-card" href="#hookah">قلیان</a></div></nav><main id="menu"></main><footer><div class="ornament">✦ ❖ ✦</div><b>ROMANCE CAFE</b><br>اسلام‌آباد غرب، بلوار معلم<br>با عشق، برای لحظه‌های شما</footer></div>
 <script>
-const groups = [
-["cold","بار سرد",[["نوشیدنی آلمانی","320"],["لیموناد کلاسیک","240"],["موهیتو","260"],["رد موهیتو","295"],["موکتل بری فرش","280"],["موکتل پیناکولا","280"],["اسموتی توت فرنگی","378"],["لیموناد خیار نعنا","245"],["آیس کارامل ماکیاتو","340"],["امریکانو","180"],["آیس امریکانو","190"],["معجون ویژه","397"],["شیر موز","343"],["شیر توت فرنگی","320"]]],
-["hot","بار گرم",[["چای ماچا","250"],["چای ترش","250"],["چای سبز","250"],["چای ماسالا","275"],["چای ویژه","250"],["اسپرسو","140"],["کاپوچینو","275"],["لته","275"],["چای بابونه","250"],["چای نعناع","250"],["شیر زرد چوبه","250"],["شکلات داغ","275"],["چای زنجبیل عسل","250"],["گل گاو زبان","250"],["چای دارچین","250"],["شیر بادام داغ با وانیل","250"]]],
-["pasta","پاستا",[["چیکن الفردو","559"],["بیف الفردو","637"],["چیکن پارمسان","697"]]],
-["fried","سوخاری",[["فیله استریپس","498"],["کوردن بلو","578"],["قارچ سوخاری","498"],["بشقاب سوخاری","699"]]],
-["starter","پیش غذا",[["فرنچ فرایز","320"],["دیپ فرنچ فرایز","343"],["ماشروم فرنچ فرایز","364"],["پارمسان فرنچ فرایز","334"],["سیب مخصوص","374"],["سیب رومنس","550"]]],
-["cake","کیک",[["کیک خیس شکلاتی","210"],["کیک بستنی","300"]]],
-["salad","سالاد",[["سالاد گریل یک نفره","495"],["سالاد گریل دو نفره","623"],["سالاد سزار سوخاری یک نفره","495"],["سالاد سزار سوخاری دو نفره","623"],["مرغ گریل","573"],["سالاد چیکن کرپسپی","573"]]],
-["panini","پنینی",[["فاهیتا مرغ","577"],["فاهیتا گوشت","640"],["استیک مرغ","680"],["میکس","600"],["چیکن باربیکیو","570"]]],
-["american","پیتزا آمریکایی",[["گرایند دو نفره","699"],["گرایند سه نفره","799"],["رست بیف دو نفره","751"],["رست بیف سه نفره","832"],["رست پپرونی دو نفره","699"],["رست پپرونی سه نفره","779"],["رستیک دو نفره","838"],["رستیک سه نفره","889"],["چیکن باربیکیو دو نفره","613"],["چیکن باربیکیو سه نفره","683"],["چیکنزو دو نفره","594"],["چیکنزو سه نفره","667"],["قارچ و مرغ دو نفره","597"],["قارچ و مرغ سه نفره","667"],["وایت چیکن دو نفره","593"],["وایت چیکن سه نفره","683"],["کوردن بلو دو نفره","593"],["کوردن بلو سه نفره","689"],["چوریتسو دو نفره","592"],["چوریتسو سه نفره","863"],["پیتزا یونانی","783"]]],
-["italian","پیتزا ایتالیایی",[["سیر استیک دو نفره","777"],["سیر استیک سه نفره","930"],["کوردن بلو دو نفره","612"],["کوردن بلو سه نفره","668"],["مارگاریتا دو نفره","568"],["مارگاریتا سه نفره","598"],["میت بال دو نفره","798"],["میت بال سه نفره","884"],["پپرونی دو نفره","648"],["پپرونی سه نفره","698"],["چیکن ماشروم دو نفره","625"],["چیکن ماشروم سه نفره","675"]]],
-["iranian","غذای ایرانی",[["چلو جوجه","650"],["چلو کوبیده","750"],["میکس","920"],["نگینی","790"]]],
-["burger","برگر",[["مگا بیف برگر","677"],["زینگر برگر","447"],["دابل زینگر","520"],["دابل دن","888"],["کلاسیک","547"],["چیز برگر","577"],["ماشروم برگر","582"],["بیکن برگز","712"]]],
-["hookah","قلیان",[["ادامس نعنا","260"],["ادامس بادکنکی","260"],["ادامس دارچین","260"],["الو یخ","260"],["Love","260"],["تمشک بستنی","260"],["هندوانه نعنا","260"],["پرتغال خامه","260"],["دوسیب یخ","260"],["نوشابه","260"],["گاد فادر","260"],["پاستیل","260"],["شب های مسکو","260"],["شب های رومنس","315"],["رومنس vip","315"],["شیر نارگیل","260"],["هلو انبه","260"],["دوسیب شلیل","230"],["دوسیب","230"],["دوسیب چولک","230"],["لیمو نعنا","260"],["شیخ مانی","260"]]]
+const groups=[
+["cold","بار سرد",[["نوشیدنی آلمانی",320],["لیموناد کلاسیک",240],["موهیتو",260],["رد موهیتو",295],["موکتل بری فرش",280],["موکتل پیناکولا",280],["اسموتی توت فرنگی",378],["لیموناد خیار نعنا",245],["آیس کارامل ماکیاتو",340],["امریکانو",180],["آیس امریکانو",190],["معجون ویژه",397],["شیر موز",343],["شیر توت فرنگی",320]]],
+["hot","بار گرم",[["چای ماچا",250],["چای ترش",250],["چای سبز",250],["چای ماسالا",275],["چای ویژه",250],["اسپرسو",140],["کاپوچینو",275],["لته",275],["چای بابونه",250],["چای نعناع",250],["شیر زرد چوبه",250],["شکلات داغ",275],["چای زنجبیل عسل",250],["گل گاو زبان",250],["چای دارچین",250],["شیر بادام داغ با وانیل",250]]],
+["pasta","پاستا",[["چیکن الفردو",559],["بیف الفردو",637],["چیکن پارمسان",697]]],
+["fried","سوخاری",[["فیله استریپس",498],["کوردن بلو",578],["قارچ سوخاری",498],["بشقاب سوخاری",699]]],
+["starter","پیش غذا",[["فرنچ فرایز",320],["دیپ فرنچ فرایز",343],["ماشروم فرنچ فرایز",364],["پارمسان فرنچ فرایز",334],["سیب مخصوص",374],["سیب رومنس",550]]],
+["cake","کیک",[["کیک خیس شکلاتی",210],["کیک بستنی",300]]],
+["salad","سالاد",[["سالاد گریل یک نفره",495],["سالاد گریل دو نفره",623],["سالاد سزار سوخاری یک نفره",495],["سالاد سزار سوخاری دو نفره",623],["مرغ گریل",573],["سالاد چیکن کرپسپی",573]]],
+["panini","پنینی",[["فاهیتا مرغ",577],["فاهیتا گوشت",640],["استیک مرغ",680],["میکس",600],["چیکن باربیکیو",570]]],
+["american","پیتزا آمریکایی",[["گرایند دو نفره",699],["گرایند سه نفره",799],["رست بیف دو نفره",751],["رست بیف سه نفره",832],["رست پپرونی دو نفره",699],["رست پپرونی سه نفره",779],["رستیک دو نفره",838],["رستیک سه نفره",889],["چیکن باربیکیو دو نفره",613],["چیکن باربیکیو سه نفره",683],["چیکنزو دو نفره",594],["چیکنزو سه نفره",667],["قارچ و مرغ دو نفره",597],["قارچ و مرغ سه نفره",667],["وایت چیکن دو نفره",593],["وایت چیکن سه نفره",683],["کوردن بلو دو نفره",593],["کوردن بلو سه نفره",689],["چوریتسو دو نفره",592],["چوریتسو سه نفره",863],["پیتزا یونانی",783]]],
+["italian","پیتزا ایتالیایی",[["سیر استیک دو نفره",777],["سیر استیک سه نفره",930],["کوردن بلو دو نفره",612],["کوردن بلو سه نفره",668],["مارگاریتا دو نفره",568],["مارگاریتا سه نفره",598],["میت بال دو نفره",798],["میت بال سه نفره",884],["پپرونی دو نفره",648],["پپرونی سه نفره",698],["چیکن ماشروم دو نفره",625],["چیکن ماشروم سه نفره",675]]],
+["iranian","غذای ایرانی",[["چلو جوجه",650],["چلو کوبیده",750],["میکس",920],["نگینی",790]]],
+["burger","برگر",[["مگا بیف برگر",677],["زینگر برگر",447],["دابل زینگر",520],["دابل دن",888],["کلاسیک",547],["چیز برگر",577],["ماشروم برگر",582],["بیکن برگز",712]]],
+["hookah","قلیان",[["ادامس نعنا",260],["ادامس بادکنکی",260],["ادامس دارچین",260],["الو یخ",260],["Love",260],["تمشک بستنی",260],["هندوانه نعنا",260],["پرتغال خامه",260],["دوسیب یخ",260],["نوشابه",260],["گاد فادر",260],["پاستیل",260],["شب های مسکو",260],["شب های رومنس",315],["رومنس vip",315],["شیر نارگیل",260],["هلو انبه",260],["دوسیب شلیل",230],["دوسیب",230],["دوسیب چولک",230],["لیمو نعنا",260],["شیخ مانی",260]]]
 ];
-document.getElementById("menu").innerHTML=groups.map(([id,title,items])=>`<section id="${id}"><h2>${title}</h2><div class="items">${items.map(([name,price])=>`<div class="item"><span class="name">${name}</span><span class="price">${price}</span></div>`).join("")}</div></section>`).join("");
-</script>
-</body></html>
+document.getElementById('menu').innerHTML=groups.map(([id,title,items])=>`<section id="${id}"><h2>${title}</h2><div class="items">${items.map(([name,price])=>`<div class="item"><span>${name}</span><span class="price">${price}</span></div>`).join('')}</div></section>`).join('');
+</script></body></html>
